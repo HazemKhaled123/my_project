@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: customer_orders_summary
+    description: "ملخص طلبات كل عميل"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - accepted_values:
+              values: ['القاهرة', 'الإسكندرية', 'الجيزة']
+      - name: total_spent
+        tests:
+          - not_null

@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "بيانات خام جاية من نظام المبيعات"
+    schema: main
+    tables:
+      - name: raw_customers
+        description: "جدول العملاء الخام"
+        columns:
+          - name: customer_id
+            description: "معرّف العميل"
+            tests:
+              - unique
+              - not_null
+          - name: customer_name
+            description: "اسم العميل"
+      - name: raw_orders
+        description: "جدول الطلبات الخام"
+        columns:
+          - name: order_id
+            description: "معرّف الطلب"
+            tests:
+              - unique
+              - not_null

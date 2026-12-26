@@ -1,0 +1,1 @@
+select * from {{ref('customer_orders_summary')}} where total_spent < 0
